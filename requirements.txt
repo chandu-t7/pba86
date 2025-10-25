@@ -1,0 +1,12 @@
+# Library Catalog System Requirements
+# No external dependencies required - uses only Python standard library
+
+# Python version requirement
+# Python 3.7 or higher
+
+# Standard library modules used:
+# - hashlib (for SHA-256 hashing)
+# - datetime (for date/time operations)
+# - typing (for type hints)
+# - random (for demonstration data)
+# - string (for demonstration data)
